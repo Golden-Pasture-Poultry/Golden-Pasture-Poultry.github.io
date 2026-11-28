@@ -19,20 +19,20 @@
                 extend: {
                     colors: {
                         forest: {
-                            DEFAULT: '#0F2544',
-                            dark: '#09182E',
-                            light: '#1B3A66',
+                            DEFAULT: '#2D3F11',
+                            dark: '#22300C',
+                            light: '#3D5418',
                         },
                         olivegold: {
-                            DEFAULT: '#38BDF8',
-                            dark: '#0284C7',
-                            light: '#7DD3FC',
+                            DEFAULT: '#A4A80C',
+                            dark: '#8C9009',
+                            light: '#BCC018',
                         },
                         cream: {
-                            DEFAULT: '#F4F8FC',
-                            dark: '#E6EFF8',
+                            DEFAULT: '#FAF8F2',
+                            dark: '#F0ECE1',
                         },
-                        charcoal: '#102138'
+                        charcoal: '#1E2414'
                     },
                     fontFamily: {
                         display: ['Fredoka', 'sans-serif'],
@@ -58,7 +58,7 @@
                         <span class="font-display text-2xl sm:text-3xl font-bold tracking-wide text-white block leading-none">
                             GOLDEN PASTURE
                         </span>
-                        <span class="text-[11px] uppercase tracking-[0.2em] text-white font-bold block mt-0.5">
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-olivegold font-bold block mt-0.5">
                             "Poultry For Africa."
                         </span>
                     </div>
@@ -66,14 +66,18 @@
 
                 <!-- Desktop Navigation Links -->
                 <nav class="hidden md:flex items-center gap-8">
-                    <a href="#home" class="text-white hover:text-white font-semibold text-sm transition-colors">Home</a>
-                    <a href="#products" class="text-white hover:text-white font-semibold text-sm transition-colors">Our Products</a>
-                    <a href="#why-us" class="text-white hover:text-white font-semibold text-sm transition-colors">Why Golden Pasture</a>
-                    <a href="#contact" class="text-white hover:text-white font-semibold text-sm transition-colors">Talk To Us</a>
+                    <a href="#home" class="text-white/90 hover:text-olivegold font-semibold text-sm transition-colors">Home</a>
+                    <a href="#products" class="text-white/90 hover:text-olivegold font-semibold text-sm transition-colors">Our Products</a>
+                    <a href="#why-us" class="text-white/90 hover:text-olivegold font-semibold text-sm transition-colors">Why Golden Pasture</a>
+                    <a href="#contact" class="text-white/90 hover:text-olivegold font-semibold text-sm transition-colors">Talk To Us</a>
                 </nav>
 
                 <!-- CTA & Mobile Menu Button -->
                 <div class="flex items-center gap-3">
+                    <a href="https://wa.me/27827471686?text=Hello%20Golden%20Pasture!%20I%20would%20like%20to%20inquire%20about%20your%20eggs%20and%20chicken." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:bg-cream text-forest font-bold text-sm px-4 py-2.5 rounded-xl shadow-md transition-all">
+                        <i class="fa-brands fa-whatsapp text-green-600 text-lg"></i>
+                        <span class="hidden sm:inline">WhatsApp Us</span>
+                    </a>
                     <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden text-white p-2.5 rounded-xl hover:bg-forest-light focus:outline-none">
                         <i class="fa-solid fa-bars text-xl"></i>
                     </button>
@@ -92,50 +96,39 @@
 
     <!-- Hero Section (Inspired by Brochure's Signature Split Forest Green & Golden Olive Panels) -->
     <section id="home" class="relative overflow-hidden bg-forest text-white">
-        <!-- Hero Background Image (`EGGS.jpg`) with Deep Blue Overlay for Readability -->
-        <div class="absolute inset-0 z-0">
-            <img 
-                src="EGGS.jpg" 
-                alt="Golden Pasture Fresh Cage-Free Table Eggs Background" 
-                onerror="this.style.display='none';"
-                class="w-full h-full object-cover object-center opacity-40"
-            >
-            <div class="absolute inset-0 bg-gradient-to-r from-forest/95 via-forest/80 to-forest/65"></div>
-        </div>
-
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
             <!-- <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center"> -->
                 
                 <!-- Left Column: Brochure Typography & Value Proposition -->
                 <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-                    <div class="inline-flex items-center gap-2 bg-olivegold/20 border border-olivegold text-white px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase">
+                    <div class="inline-flex items-center gap-2 bg-olivegold/20 border border-olivegold text-olivegold px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold tracking-wider uppercase">
                         <i class="fa-solid fa-wheat-awn"></i>
                         <span>Farm Fresh &bull; Bulk &amp; Retail Supply</span>
                     </div>
 
                     <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1] uppercase">
                         <span class="text-white block">GOLDEN PASTURE</span>
-                        <span class="text-white block mt-2 text-2xl sm:text-3xl lg:text-4xl">
+                        <span class="text-olivegold block mt-2 text-2xl sm:text-3xl lg:text-4xl">
                             FRESH CAGE FREE TABLE EGGS AND AFFORDABLE QUALITY CHICKEN.
                         </span>
                     </h1>
 
                     <!-- Action Buttons -->
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-                        <a href="#products" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-olivegold hover:bg-olivegold-light text-white font-extrabold text-base px-7 py-4 rounded-2xl shadow-xl transition-all transform hover:-translate-y-0.5">
+                        <a href="#products" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-olivegold hover:bg-olivegold-light text-forest font-extrabold text-base px-7 py-4 rounded-2xl shadow-xl transition-all transform hover:-translate-y-0.5">
                             <i class="fa-solid fa-basket-shopping"></i>
-                            <span class="text-white">Explore Our Products</span>
+                            <span>Explore Our Products</span>
                         </a>
                         <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 border-2 border-white/30 text-white font-bold text-base px-7 py-4 rounded-2xl transition-all">
-                            <i class="fa-solid fa-phone-volume text-white"></i>
-                            <span class="text-white">Talk To Us</span>
+                            <i class="fa-solid fa-phone-volume text-olivegold"></i>
+                            <span>Talk To Us</span>
                         </a>
                     </div>
 
                     <!-- Brochure Slogan Banner -->
                     <div class="pt-4 flex items-center justify-center lg:justify-start gap-3">
                         <span class="h-0.5 w-10 bg-olivegold rounded-full"></span>
-                        <p class="font-display text-xl sm:text-2xl tracking-wider text-white uppercase">
+                        <p class="font-display text-xl sm:text-2xl tracking-wider text-olivegold uppercase">
                             “POULTRY FOR AFRICA.”
                         </p>
                         <span class="h-0.5 w-10 bg-olivegold rounded-full"></span>
@@ -173,7 +166,7 @@
                     <img 
                         src="EGGS.jpeg" 
                         alt="Golden Pasture Fresh Cage-Free Table Eggs" 
-                        onerror="this.onerror=null;this.src='https://placehold.co/800x500/0F2544/FFFFFF?text=Fresh+Cage-Free+Table+Eggs';"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x500/2D3F11/FFFFFF?text=Fresh+Cage-Free+Table+Eggs';"
                         class="w-full h-full object-cover"
                     >
                     <div class="absolute inset-0 bg-gradient-to-t from-forest via-forest/40 to-transparent"></div>
@@ -197,7 +190,7 @@
                         <div class="p-5 rounded-2xl bg-cream border border-forest/10 hover:border-olivegold transition-all">
                             <div class="flex flex-wrap items-center gap-2">
                                 <h4 class="font-display text-xl font-bold text-forest uppercase">Large Box</h4>
-                                <span class="text-xs font-bold bg-forest text-white px-2.5 py-0.5 rounded-full">Best Value Bulk</span>
+                                <span class="text-xs font-bold bg-forest text-olivegold px-2.5 py-0.5 rounded-full">Best Value Bulk</span>
                             </div>
                             <p class="text-xs sm:text-sm text-charcoal/75 mt-1">Wholesale box of large cage-free table eggs</p>
                         </div>
@@ -227,13 +220,13 @@
                     <img 
                         src="chicken.jpeg" 
                         alt="Golden Pasture Affordable Quality Chicken" 
-                        onerror="this.onerror=null;this.src='https://placehold.co/800x500/38BDF8/102138?text=Affordable+Quality+Chicken';"
+                        onerror="this.onerror=null;this.src='https://placehold.co/800x500/A4A80C/1E2414?text=Affordable+Quality+Chicken';"
                         class="w-full h-full object-cover"
                     >
                     <div class="absolute inset-0 bg-gradient-to-t from-forest via-forest/40 to-transparent"></div>
                     <div class="absolute top-4 left-4">
-                        <span class="bg-olivegold text-white font-extrabold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-xl shadow">
-                            100% Farm Raised
+                        <span class="bg-olivegold text-forest font-extrabold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-xl shadow">
+                            Farm Raised Broilers
                         </span>
                     </div>
                     <div class="absolute bottom-4 left-6 right-6">
@@ -251,7 +244,7 @@
                         <div class="p-5 rounded-2xl bg-cream border border-forest/10 hover:border-olivegold transition-all">
                             <div class="flex flex-wrap items-center gap-2">
                                 <h4 class="font-display text-xl font-bold text-forest uppercase">Processed Chicken</h4>
-                                <span class="text-xs font-bold bg-forest text-white px-2.5 py-0.5 rounded-full">Ready to Cook</span>
+                                <span class="text-xs font-bold bg-forest text-olivegold px-2.5 py-0.5 rounded-full">Ready to Cook</span>
                             </div>
                             <p class="text-xs sm:text-sm text-charcoal/75 mt-1">Clean, dressed, and fresh whole broiler chicken</p>
                         </div>
@@ -267,10 +260,10 @@
                     </div>
 
                     <!-- Bulk Enquiry Note Box -->
-                    <div class="mt-4 p-4 rounded-2xl bg-forest text-white border border-olivegold/40 flex items-start gap-3">
-                        <i class="fa-solid fa-phone-volume text-white text-lg mt-0.5"></i>
-                        <p class="text-xs sm:text-sm text-white font-medium">
-                            <strong class="text-white">Enquiring for your household, event, shop, or restaurant?</strong> Reach out via phone, WhatsApp, or email below for current quotes and availability.
+                    <div class="mt-4 p-4 rounded-2xl bg-olivegold/15 border border-olivegold/40 flex items-start gap-3">
+                        <i class="fa-solid fa-phone-volume text-forest text-lg mt-0.5"></i>
+                        <p class="text-xs sm:text-sm text-forest font-medium">
+                            <strong>Enquiring for your household, event, shop, or restaurant?</strong> Reach out via phone, WhatsApp, or email below for current quotes and availability.
                         </p>
                     </div>
                 </div>
@@ -283,7 +276,7 @@
     <section id="why-us" class="py-16 sm:py-20 bg-cream-dark border-y border-forest/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="inline-block bg-forest text-white font-extrabold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">
+                <span class="inline-block bg-forest text-olivegold font-extrabold text-xs uppercase tracking-widest px-4 py-1.5 rounded-full mb-3">
                     “POULTRY FOR AFRICA.”
                 </span>
                 <h2 class="font-display text-3xl sm:text-4xl font-bold text-forest uppercase">
@@ -345,16 +338,16 @@
                     
                     <!-- Left Brand & Slogan -->
                     <div class="lg:col-span-5 text-center lg:text-left space-y-3">
-                        <span class="inline-block bg-forest text-white font-extrabold text-xs uppercase tracking-[0.2em] px-4 py-1.5 rounded-full">
+                        <span class="inline-block bg-forest text-olivegold font-extrabold text-xs uppercase tracking-[0.2em] px-4 py-1.5 rounded-full">
                             TALK TO US
                         </span>
-                        <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase tracking-tight text-white">
+                        <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase tracking-tight text-forest">
                             GOLDEN PASTURE
                         </h2>
-                        <p class="font-bold text-sm sm:text-base uppercase tracking-wide text-white">
+                        <p class="font-bold text-sm sm:text-base uppercase tracking-wide text-forest/90">
                             FRESH CAGE FREE TABLE EGGS AND AFFORDABLE QUALITY CHICKEN.
                         </p>
-                        <p class="font-display text-xl sm:text-2xl font-bold uppercase pt-2 text-white">
+                        <p class="font-display text-xl sm:text-2xl font-bold uppercase pt-2 text-forest">
                             “POULTRY FOR AFRICA.”
                         </p>
                     </div>
@@ -363,34 +356,34 @@
                     <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <!-- Phone 1 -->
                         <a href="tel:+27827471686" class="bg-forest hover:bg-forest-dark text-white rounded-2xl p-5 flex items-center gap-4 shadow-lg transition-transform hover:-translate-y-0.5">
-                            <div class="w-12 h-12 rounded-xl bg-olivegold text-white flex items-center justify-center text-xl flex-shrink-0">
+                            <div class="w-12 h-12 rounded-xl bg-olivegold text-forest flex items-center justify-center text-xl flex-shrink-0">
                                 <i class="fa-solid fa-phone"></i>
                             </div>
                             <div>
-                                <span class="text-xs uppercase tracking-wider text-white font-bold block">Call / WhatsApp</span>
-                                <span class="font-display text-lg sm:text-xl font-bold tracking-wide text-white">+27 82 747 1686</span>
+                                <span class="text-xs uppercase tracking-wider text-olivegold font-bold block">Call / WhatsApp</span>
+                                <span class="font-display text-lg sm:text-xl font-bold tracking-wide">+27 82 747 1686</span>
                             </div>
                         </a>
 
                         <!-- Phone 2 -->
                         <a href="tel:+27767971885" class="bg-forest hover:bg-forest-dark text-white rounded-2xl p-5 flex items-center gap-4 shadow-lg transition-transform hover:-translate-y-0.5">
-                            <div class="w-12 h-12 rounded-xl bg-olivegold text-white flex items-center justify-center text-xl flex-shrink-0">
+                            <div class="w-12 h-12 rounded-xl bg-olivegold text-forest flex items-center justify-center text-xl flex-shrink-0">
                                 <i class="fa-solid fa-phone"></i>
                             </div>
                             <div>
-                                <span class="text-xs uppercase tracking-wider text-white font-bold block">Call / WhatsApp</span>
-                                <span class="font-display text-lg sm:text-xl font-bold tracking-wide text-white">+27 76 797 1885</span>
+                                <span class="text-xs uppercase tracking-wider text-olivegold font-bold block">Call / WhatsApp</span>
+                                <span class="font-display text-lg sm:text-xl font-bold tracking-wide">+27 76 797 1885</span>
                             </div>
                         </a>
 
                         <!-- Email -->
-                        <a href="mailto:goldenpasturesa@gmail.com" class="sm:col-span-2 bg-forest hover:bg-forest-dark text-white rounded-2xl p-5 flex items-center gap-4 shadow-lg transition-transform hover:-translate-y-0.5">
-                            <div class="w-12 h-12 rounded-xl bg-olivegold text-white flex items-center justify-center text-xl flex-shrink-0">
+                        <a href="mailto:goldenpasturesa@gmail.com" class="sm:col-span-2 bg-white hover:bg-cream text-forest rounded-2xl p-5 flex items-center gap-4 shadow-lg transition-transform hover:-translate-y-0.5">
+                            <div class="w-12 h-12 rounded-xl bg-forest text-olivegold flex items-center justify-center text-xl flex-shrink-0">
                                 <i class="fa-solid fa-envelope"></i>
                             </div>
                             <div class="overflow-hidden">
-                                <span class="text-xs uppercase tracking-wider text-white font-bold block">Email Inquiries &amp; Orders</span>
-                                <span class="font-bold text-base sm:text-xl break-all text-white">goldenpasturesa@gmail.com</span>
+                                <span class="text-xs uppercase tracking-wider text-forest/70 font-bold block">Email Inquiries &amp; Orders</span>
+                                <span class="font-bold text-base sm:text-xl break-all">goldenpasturesa@gmail.com</span>
                             </div>
                         </a>
                     </div>
@@ -399,9 +392,9 @@
             </div>
 
             <!-- Bottom Copyright Bar -->
-            <div class="mt-12 pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white">
+            <div class="mt-12 pt-8 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/75">
                 <p>&copy; <span id="year"></span> GOLDEN PASTURE. All rights reserved.</p>
-                <p class="font-display tracking-wider text-white uppercase">“POULTRY FOR AFRICA.”</p>
+                <p class="font-display tracking-wider text-olivegold uppercase">“POULTRY FOR AFRICA.”</p>
             </div>
         </div>
     </footer>
